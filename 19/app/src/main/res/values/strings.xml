@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Movies</string>
+    <string name="title">Каталог фильмов</string>
+    <string name="hint_search">Поиск по названию или жанру</string>
+    <string name="btn_back">Назад</string>
+    <string name="empty_search">Ничего не найдено</string>
+    <string name="btn_sort_rating">По рейтингу</string>
+</resources>

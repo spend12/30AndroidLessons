@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/2Counter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/3BusinessCard" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/4AgeCalculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/5QrCode" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/6Multiplication" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/7Converter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/8Dice" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/9Auth" vcs="Git" />
+  </component>
+</project>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Stopwatch</string>
+
+    <!-- Секундомер -->
+    <string name="btn_start">Старт</string>
+    <string name="btn_pause">Пауза</string>
+    <string name="btn_lap">Круг</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="btn_to_timer">Таймер →</string>
+
+    <!-- Таймер -->
+    <string name="hint_seconds">Секунды</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="time_up">Время вышло!</string>
+    <string name="btn_to_stopwatch">← Секундомер</string>
+</resources>
